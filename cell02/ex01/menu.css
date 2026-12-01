@@ -1,0 +1,109 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 16px;
+    background-color: #fff7e7;
+    color: #34251e;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.brand {
+    color: #a52d50;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.sandwich {
+    font-size: 64px;
+}
+
+h1 {
+    font-size: 40px;
+    margin: 15px 0;
+}
+
+header p {
+    color: #806d5a;
+}
+
+header .brand {
+    color: #a52d50;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    max-width: 650px;
+    margin: 40px auto;
+}
+
+.dropdown {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+}
+
+.dropdown button {
+    width: 100%;
+    padding: 18px 5px;
+    border: none;
+    border-radius: 8px;
+    color: #34251e;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.bread {
+    background-color: #dca75e;
+}
+
+.ham {
+    background-color: #e8a1a1;
+}
+
+.cheese {
+    background-color: #f4d66e;
+}
+
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    background-color: white;
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+    z-index: 1;
+}
+
+.submenu li {
+    padding: 15px 5px;
+    border-bottom: 1px solid #eeeeee;
+    overflow-wrap: anywhere;
+}
+
+.submenu li:hover {
+    background-color: #fff0d2;
+}
+
+.dropdown:hover .submenu,
+.dropdown:focus-within .submenu {
+    display: block;
+}
+
+.dropdown:hover button,
+.dropdown:focus-within button {
+    border-radius: 8px 8px 0 0;
+}
