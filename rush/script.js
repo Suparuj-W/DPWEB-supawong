@@ -1,4 +1,4 @@
-const button = document.querySelector("button");
+const button = document.getElementById("hours-button");
 const hours = document.getElementById("hours");
 
 button.addEventListener("click", function () {

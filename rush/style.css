@@ -11,36 +11,35 @@ body {
     font-family: Arial, sans-serif;
     background-color: #faf7f2;
     color: #333333;
+    padding-top: 65px;
 }
 
 /* Navigation */
 
 nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
     background-color: #60432f;
     padding: 20px 8%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    position: sticky;
-    top: 0;
-    z-index: 10;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
 }
 
 .logo {
-    color: white;
-    font-size: 24px;
+    font-size: 22px;
     font-weight: bold;
-    text-decoration: none;
 }
 
 .nav-links {
     display: flex;
     gap: 25px;
-}
-
-.nav-links a {
-    color: white;
-    text-decoration: none;
 }
 
 .nav-links a:hover {
@@ -50,19 +49,16 @@ nav {
 /* Sections */
 
 section {
-    padding: 60px 20px;
-    text-align: center;
-    scroll-margin-top: 100px;
+    padding: 60px 8%;
+    scroll-margin-top: 65px;
+}
+
+h1, h2 {
+    color: #60432f;
 }
 
 h1 {
-    font-size: 40px;
-    color: #60432f;
-}
-
-h2 {
-    font-size: 30px;
-    color: #60432f;
+    font-size: 36px;
 }
 
 p {
@@ -71,67 +67,71 @@ p {
 
 /* Home */
 
+#home {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+}
+
+.intro {
+    width: 400px;
+}
+
 #home img {
-    width: 300px;
+    width: 350px;
     max-width: 100%;
-    height: auto;
 }
 
 /* Buttons */
 
-.button,
-button {
+.button, button {
     display: inline-block;
     background-color: #60432f;
     color: white;
-    padding: 12px 24px;
+    padding: 12px 20px;
     border: none;
-    border-radius: 5px;
+    border-radius: 4px;
     text-decoration: none;
-    font-size: 16px;
+    font-size: 14px;
     cursor: pointer;
 }
 
-.button:hover,
-button:hover {
-    background-color: #805c43;
+.button:hover, button:hover {
+    background-color: #805b41;
 }
 
 /* Menu */
 
 #menu {
-    background-color: #efe7db;
-}
-
-.menu-list {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    max-width: 1000px;
-    margin: 30px auto;
-}
-
-.menu-item {
     background-color: white;
-    width: 30%;
-    padding: 25px;
-    border-radius: 8px;
 }
 
-.menu-item h3 {
-    color: #60432f;
+#menu h2 {
+    max-width: 800px;
+    margin: 0 auto 25px;
 }
 
-.price {
-    font-weight: bold;
-    color: #60432f;
+table {
+    width: 100%;
+    max-width: 800px;
+    margin: auto;
+    border-collapse: collapse;
+}
+
+td {
+    padding: 18px 0;
+    border-bottom: 1px solid #dddddd;
+}
+
+td:last-child {
+    text-align: right;
 }
 
 /* About */
 
-#about p {
-    max-width: 650px;
-    margin: 20px auto;
+#about {
+    text-align: center;
 }
 
 #hours {
@@ -155,40 +155,69 @@ footer p {
 /* Responsive Design */
 
 @media screen and (max-width: 768px) {
-    nav {
-        flex-direction: column;
-        gap: 15px;
-        padding: 15px;
+    body {
+        padding-top: 95px;
     }
 
-    .nav-links {
-        gap: 20px;
+    nav {
+        flex-direction: column;
+        gap: 12px;
+        padding: 15px;
     }
 
     section {
         padding: 40px 20px;
-        scroll-margin-top: 120px;
+        scroll-margin-top: 95px;
+    }
+
+    #home {
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+    }
+
+    .intro {
+        width: 100%;
+    }
+
+    #home img {
+        width: 250px;
     }
 
     h1 {
         font-size: 28px;
     }
+}
 
-    h2 {
-        font-size: 24px;
-    }
+/* Coffee Background */
 
-    #home img {
-        width: 220px;
-    }
+#home {
+    min-height: 420px;
+    background-color: #60432f;
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.5),
+        rgba(0, 0, 0, 0.5)
+    ), url("images/coffee-beans.jpg");
+    background-size: cover;
+    background-position: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
 
-    .menu-list {
-        flex-direction: column;
-        align-items: center;
-    }
+#home h1 {
+    color: white;
+}
 
-    .menu-item {
-        width: 100%;
-        max-width: 400px;
+#home .button {
+    background-color: white;
+    color: #60432f;
+}
+
+@media screen and (max-width: 768px) {
+    #home {
+        min-height: 350px;
+        padding: 40px 20px;
     }
 }
+
