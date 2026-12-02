@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Café</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <nav>
+        <a class="logo" href="#home">Simple Café</a>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About</a>
+        </div>
+    </nav>
+
+    <main>
+
+        <section id="home">
+            <img src="images/coffee.svg" alt="A cup of coffee">
+            <h1>Welcome to Simple Café</h1>
+            <p>Good coffee. Simple moments.</p>
+            <a class="button" href="#menu">View Menu</a>
+        </section>
+
+        <section id="menu">
+            <h2>Our Menu</h2>
+
+            <div class="menu-list">
+
+                <div class="menu-item">
+                    <h3>Espresso</h3>
+                    <p>Strong and rich coffee.</p>
+                    <p class="price">50 THB</p>
+                </div>
+
+                <div class="menu-item">
+                    <h3>Latte</h3>
+                    <p>Espresso with steamed milk.</p>
+                    <p class="price">65 THB</p>
+                </div>
+
+                <div class="menu-item">
+                    <h3>Cappuccino</h3>
+                    <p>Espresso with milk and foam.</p>
+                    <p class="price">70 THB</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="about">
+            <h2>About Us</h2>
+
+            <p>
+                Simple Café is a cozy place to enjoy coffee,
+                relax and spend time with friends.
+            </p>
+
+            <button id="hours-button"
+                    aria-controls="hours"
+                    aria-expanded="false">
+                Show Opening Hours
+            </button>
+
+            <div id="hours" hidden>
+                <p>Monday - Sunday</p>
+                <p>09:00 - 18:00</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Simple Café</p>
+        <p>42 Bangkok - Discovery Piscine</p>
+        <p>Created by supawong and tryintan</p>
+    </footer>
+
+</body>
+</html>

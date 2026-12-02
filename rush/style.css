@@ -1,0 +1,194 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #faf7f2;
+    color: #333333;
+}
+
+/* Navigation */
+
+nav {
+    background-color: #60432f;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+/* Sections */
+
+section {
+    padding: 60px 20px;
+    text-align: center;
+    scroll-margin-top: 100px;
+}
+
+h1 {
+    font-size: 40px;
+    color: #60432f;
+}
+
+h2 {
+    font-size: 30px;
+    color: #60432f;
+}
+
+p {
+    line-height: 1.6;
+}
+
+/* Home */
+
+#home img {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Buttons */
+
+.button,
+button {
+    display: inline-block;
+    background-color: #60432f;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.button:hover,
+button:hover {
+    background-color: #805c43;
+}
+
+/* Menu */
+
+#menu {
+    background-color: #efe7db;
+}
+
+.menu-list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.menu-item {
+    background-color: white;
+    width: 30%;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+.menu-item h3 {
+    color: #60432f;
+}
+
+.price {
+    font-weight: bold;
+    color: #60432f;
+}
+
+/* About */
+
+#about p {
+    max-width: 650px;
+    margin: 20px auto;
+}
+
+#hours {
+    margin-top: 20px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #60432f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 5px;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+
+@media screen and (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .nav-links {
+        gap: 20px;
+    }
+
+    section {
+        padding: 40px 20px;
+        scroll-margin-top: 120px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    #home img {
+        width: 220px;
+    }
+
+    .menu-list {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .menu-item {
+        width: 100%;
+        max-width: 400px;
+    }
+}
