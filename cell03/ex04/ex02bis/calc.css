@@ -1,0 +1,26 @@
+body {
+    margin: 8px;
+    background-color: white;
+    font-family: Arial, sans-serif;
+}
+
+#calculator {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+input[type="text"] {
+    width: 120px;
+    padding: 6px;
+}
+
+select,
+input[type="submit"] {
+    padding: 6px;
+}
+
+input[type="submit"] {
+    cursor: pointer;
+}
